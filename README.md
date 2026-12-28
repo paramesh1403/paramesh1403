@@ -110,12 +110,12 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=paramesh1403&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=7EE787&text_color=C9D1D9&ring_color=7EE787&border_color=58A6FF" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=paramesh1403&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=58A6FF" alt="Top Languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=paramesh1403&show_icons=true&hide_border=false&bg_color=0D1117&title_color=58A6FF&icon_color=7EE787&text_color=C9D1D9&ring_color=7EE787&border_color=58A6FF" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=paramesh1403&layout=compact&hide_border=false&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=58A6FF" alt="Top Languages" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=paramesh1403&hide_border=true&background=0D1117&border=58A6FF&stroke=58A6FF&ring=58A6FF&fire=7EE787&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=7EE787&sideLabels=58A6FF&dates=C9D1D9" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=paramesh1403&hide_border=false&background=0D1117&border=58A6FF&stroke=58A6FF&ring=7EE787&fire=7EE787&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=7EE787&sideLabels=58A6FF&dates=C9D1D9" alt="GitHub Streak" />
 
 </div>
 
@@ -127,7 +127,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-58A6FF?style=for-the-badge&logo=github&logoColor=0D1117)](https://github.com/paramesh1403)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-58A6FF?style=for-the-badge&logoColor=0D1117)](https://www.linkedin.com/in/paramesh-m-a4a2ab3b0/)
-[![Email](https://img.shields.io/badge/Email-7EE787?style=for-the-badge&logo=gmail&logoColor=0D1117)](mailto:parameshm1403@gmail.com)
+[![Email](https://img.shields.io/badge/Email-58A6FF?style=for-the-badge&logo=gmail&logoColor=0D1117)](mailto:parameshm1403@gmail.com)
 
 </div>
 
