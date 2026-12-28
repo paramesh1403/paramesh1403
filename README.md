@@ -7,7 +7,7 @@
 **AI & ML Student | Aspiring Data Scientist | Machine Learning Enthusiast**
 
 ![Profile Views](https://komarev.com/ghpvc/?username=paramesh1403&label=Profile%20Views&color=58A6FF&style=flat-square)
-[![GitHub](https://img.shields.io/badge/GitHub-paramesh1403-181717?style=flat-square&logo=github)](https://github.com/paramesh1403)
+[![GitHub](https://img.shields.io/badge/GitHub-paramesh1403-58A6FF?style=flat-square&logo=github&logoColor=C9D1D9&labelColor=0D1117)](https://github.com/paramesh1403)
 
 </div>
 
@@ -37,9 +37,9 @@
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-58A6FF?style=for-the-badge&logo=python&logoColor=0D1117)
+![C](https://img.shields.io/badge/C-58A6FF?style=for-the-badge&logo=c&logoColor=0D1117)
+![C++](https://img.shields.io/badge/C%2B%2B-58A6FF?style=for-the-badge&logo=cplusplus&logoColor=0D1117)
 
 </div>
 
@@ -47,10 +47,10 @@
 
 <div align="center">
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-7EE787?style=for-the-badge&logo=pandas&logoColor=0D1117)
+![NumPy](https://img.shields.io/badge/NumPy-7EE787?style=for-the-badge&logo=numpy&logoColor=0D1117)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-7EE787?style=for-the-badge&logo=scikitlearn&logoColor=0D1117)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-7EE787?style=for-the-badge&logoColor=0D1117)
 
 </div>
 
@@ -58,8 +58,8 @@
 
 <div align="center">
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-58A6FF?style=for-the-badge&logo=html5&logoColor=0D1117)
+![CSS](https://img.shields.io/badge/CSS-58A6FF?style=for-the-badge&logo=css&logoColor=0D1117)
 
 </div>
 
@@ -67,8 +67,8 @@
 
 <div align="center">
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-7EE787?style=for-the-badge&logo=mysql&logoColor=0D1117)
+![MongoDB](https://img.shields.io/badge/MongoDB-7EE787?style=for-the-badge&logo=mongodb&logoColor=0D1117)
 
 </div>
 
@@ -76,12 +76,12 @@
 
 <div align="center">
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logoColor=white)
-![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-58A6FF?style=for-the-badge&logoColor=white)
+![Git](https://img.shields.io/badge/Git-58A6FF?style=for-the-badge&logo=git&logoColor=0D1117)
+![GitHub](https://img.shields.io/badge/GitHub-58A6FF?style=for-the-badge&logo=github&logoColor=0D1117)
+![VS Code](https://img.shields.io/badge/VS%20Code-58A6FF?style=for-the-badge&logoColor=0D1117)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-58A6FF?style=for-the-badge&logo=jupyter&logoColor=0D1117)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-58A6FF?style=for-the-badge&logo=googlecolab&logoColor=0D1117)
+![Antigravity](https://img.shields.io/badge/Antigravity-58A6FF?style=for-the-badge&logoColor=0D1117)
 
 </div>
 
@@ -110,12 +110,12 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=paramesh1403&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=paramesh1403&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=paramesh1403&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=7EE787&text_color=C9D1D9&ring_color=7EE787&border_color=58A6FF" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=paramesh1403&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=58A6FF" alt="Top Languages" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=paramesh1403&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=paramesh1403&hide_border=true&background=0D1117&border=58A6FF&stroke=58A6FF&ring=58A6FF&fire=7EE787&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=7EE787&sideLabels=58A6FF&dates=C9D1D9" alt="GitHub Streak" />
 
 </div>
 
@@ -125,9 +125,9 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/paramesh1403)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/paramesh-m-a4a2ab3b0/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:parameshm1403@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-58A6FF?style=for-the-badge&logo=github&logoColor=0D1117)](https://github.com/paramesh1403)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-58A6FF?style=for-the-badge&logoColor=0D1117)](https://www.linkedin.com/in/paramesh-m-a4a2ab3b0/)
+[![Email](https://img.shields.io/badge/Email-7EE787?style=for-the-badge&logo=gmail&logoColor=0D1117)](mailto:parameshm1403@gmail.com)
 
 </div>
 
